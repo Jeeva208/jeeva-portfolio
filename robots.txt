@@ -1,0 +1,19 @@
+# Robots.txt for Jeeva's Portfolio
+# Allows search engines to crawl the website
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.pdf$
+
+# Sitemap location
+Sitemap: https://jeeva-portfolio.com/sitemap.xml
+
+# Crawl delay (requests per second)
+Crawl-delay: 1
+
+# Comments
+# This robots.txt file allows all search engines to crawl and index the entire portfolio website
+# except for admin and private directories. The sitemap is included to help search engines
+# discover all important pages efficiently.
