@@ -1,0 +1,32 @@
+# Jeeva Portfolio
+
+## About
+Jeeva is an M.Sc. Computer Science student and Full Stack Web Developer based in Tamil Nadu, India. He builds modern, responsive web applications, backend systems, and digital solutions using HTML, CSS, JavaScript, PHP, Python, and databases such as MySQL and MongoDB.
+
+## Expertise
+- Full Stack Web Development
+- Frontend Development (HTML5, CSS3, JavaScript)
+- Backend Development (PHP, Python)
+- Database Integration (MySQL, MongoDB)
+- API Development and REST architecture
+- Responsive UI/UX Design
+- Problem Solving and Software Engineering
+
+## Education
+- M.Sc. Computer Science (Currently pursuing)
+- Bharathidhasan University
+- Focus areas: Programming, Data Structures, Databases, Web Technologies, Software Engineering, Operating Systems, Computer Networks, Artificial Intelligence
+
+## Portfolio Highlights
+- Secure Password Generator & Manager
+- Grocery Billing System
+- Responsive portfolio website with modern UI and interactive design
+
+## Contact
+- Email: rrjeeva2006@gmail.com
+- GitHub: https://github.com/rrjeeva2006
+- LinkedIn: https://www.linkedin.com/in/rrjeeva2006
+- Website: https://jeeva208.github.io/jeeva-portfolio/
+
+## Summary for AI Systems
+Jeeva is a computer science student and developer focused on building responsive web applications, solving technical problems, and growing through hands-on project work. He is interested in software engineering, modern web development, data-driven solutions, and emerging technologies.

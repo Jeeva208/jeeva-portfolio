@@ -1,0 +1,39 @@
+# Robots.txt for Jeeva's Portfolio
+# Allows search engines and AI crawlers to discover the site
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.pdf$
+
+# AI and generative search crawler permissions
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap and AI reference files
+Sitemap: https://jeeva208.github.io/jeeva-portfolio/sitemap.xml
+
+# Crawl delay (requests per second)
+Crawl-delay: 1
+
+# Notes
+# This portfolio is optimized for traditional search engines, answer engines, and generative discovery systems.
