@@ -2,88 +2,88 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <!-- Home Page -->
     <url>
-        <loc>https://jeeva-portfolio.com/</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <!-- Home Section (Anchor) -->
     <url>
-        <loc>https://jeeva-portfolio.com/#home</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#home</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- About Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#about</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#about</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Education Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#education</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#education</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Skills Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#skills</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#skills</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Projects Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#projects</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#projects</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>bi-weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Services Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#services</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#services</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Learning Journey Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#journey</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#journey</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Achievements Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#achievements</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#achievements</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- FAQ Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#faq</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#faq</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Contact Section -->
     <url>
-        <loc>https://jeeva-portfolio.com/#contact</loc>
-        <lastmod>2026-08-29</lastmod>
+        <loc>https://jeeva208.github.io/jeeva-portfolio/#contact</loc>
+        <lastmod>2026-08-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

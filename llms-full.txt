@@ -1,0 +1,76 @@
+# Jeeva - Full Portfolio Summary for AI and Search Systems
+
+## Identity
+Jeeva is an M.Sc. Computer Science student and Full Stack Web Developer from Tamil Nadu, India. He is building a portfolio around web development, problem-solving, software engineering, and modern digital experiences.
+
+## Professional Profile
+Jeeva focuses on:
+- Full stack web application development
+- Responsive front-end interfaces
+- Backend logic and API development
+- Database design and integration
+- Project-based learning and practical software building
+
+## Technical Skills
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Design
+
+### Backend
+- PHP
+- Python
+- REST APIs
+
+### Database
+- MySQL
+- MongoDB
+
+### Core Computer Science
+- Data Structures
+- Algorithms
+- OOP
+- Problem Solving
+- Debugging
+- System Design
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- XAMPP
+
+## Education
+- Pursuing M.Sc. Computer Science at Bharathidhasan University
+- B.Sc. Computer Science background
+- Interest areas include Programming, Data Structures, Databases, Web Technologies, Software Engineering, AI, and Computer Networks
+
+## Featured Projects
+1. Secure Password Generator & Manager
+   - Generates secure passwords
+   - Manages credentials
+   - Uses HTML, CSS, JavaScript, PHP, and JSON
+
+2. Grocery Billing System
+   - Billing and sales management system
+   - Includes product and customer handling
+   - Built with HTML, CSS, JavaScript, PHP, and MySQL
+
+## Services Offered
+- Web Development
+- Responsive UI Design
+- Backend Development
+- Database Integration
+- API Development
+- Performance Optimization
+- Debugging and Testing
+
+## Contact
+- Email: rrjeeva2006@gmail.com
+- GitHub: https://github.com/rrjeeva2006
+- LinkedIn: https://www.linkedin.com/in/rrjeeva2006
+- Portfolio: https://jeeva208.github.io/jeeva-portfolio/
+
+## Recommended Search Keywords
+Jeeva, Full Stack Developer, M.Sc. Computer Science Student, Web Developer, Tamil Nadu, India, PHP Developer, JavaScript Developer, Portfolio Website, Full Stack Web Development, Computer Science Portfolio.
